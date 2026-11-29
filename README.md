@@ -127,17 +127,9 @@ Analyzed restaurant menu and order data using SQL to understand menu pricing, cu
 ### 1. Product Demand & Inventory Analysis
 **Tools:** SQL | Python | Power BI
 
+Analyzed historical product demand across different warehouses, product categories and time periods to understand demand patterns, product performance and inventory requirements.
+
 🔗 [View Repository](https://github.com/DivyaBasantray/Product-Demand-Inventory-Analysis)
-
-## 🛠️ Technical Skills
-
-**SQL (Duck DB):** MySQL, Advanced SQL, Window Functions, Common Table Expressions
-
-**Python:** Pandas, NumPy, Matplotlib, Seaborn 
-
-**BI & Visualization:** Power BI, DAX, Advanced Excel  
-
-**Data Analysis:** Data Cleaning, EDA, Data Modeling, Business Intelligence
 
 ---
 
