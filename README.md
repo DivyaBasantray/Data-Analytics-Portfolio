@@ -124,14 +124,14 @@ Analyzed restaurant menu and order data using SQL to understand menu pricing, cu
 
 ## 🚛 Supply Chain & Manufacturing (Logistics) Analytics
 
-### 1. Demand Forecasting Analysis
+### 1. Product Demand & Inventory Analysis
 **Tools:** SQL | Python | Power BI
 
-🔗 [View Repository](https://github.com/DivyaBasantray/Demand-Forecasting-Analysis) 
+🔗 [View Repository](https://github.com/DivyaBasantray/Product-Demand-Inventory-Analysis)
 
 ## 🛠️ Technical Skills
 
-**SQL:** MySQL, Advanced SQL, Window Functions 
+**SQL (Duck DB):** MySQL, Advanced SQL, Window Functions, Common Table Expressions
 
 **Python:** Pandas, NumPy, Matplotlib, Seaborn 
 
