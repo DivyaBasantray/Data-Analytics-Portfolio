@@ -129,7 +129,7 @@ Analyzed restaurant menu and order data using SQL to understand menu pricing, cu
 
 Analyzed historical product demand across different warehouses, product categories and time periods to understand demand patterns, product performance and inventory requirements.
 
-🔗 [View Repository](https://github.com/DivyaBasantray/Product-Demand-Inventory-Analysis)
+🔗 [View Project Repository](https://github.com/DivyaBasantray/Product-Demand-Inventory-Analysis)
 
 ---
 
