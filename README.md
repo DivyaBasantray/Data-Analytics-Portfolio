@@ -196,7 +196,7 @@ Analyzed EV specifications and performance metrics to compare electric vehicle c
 ---
 
  ## 👩‍💻 About
-
+ 
 I build projects around **Data Analytics, AI, Machine Learning and Automation**, with a focus on turning real-world business processes into practical, automated workflows.
 
 More analytical and automated projects will be added to this repository as I continue building.
