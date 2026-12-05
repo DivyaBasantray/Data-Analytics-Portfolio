@@ -122,7 +122,7 @@ Analyzed restaurant menu and order data using SQL to understand menu pricing, cu
 
 ---
 
-## 🚛 Supply Chain & Manufacturing (Logistics) Analytics
+## 🚛 Supply Chain and Manufacturing (Logistics) Analytics
 
 ### 1. Product Demand & Inventory Analysis
 **Tools:** SQL | Python | Power BI
